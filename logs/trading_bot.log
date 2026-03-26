@@ -1,0 +1,8 @@
+2026-03-26 09:55:50,610 - INFO - Placing order: BTCUSDT BUY MARKET qty=0.001 price=None
+2026-03-26 09:55:51,418 - ERROR - Error placing order: APIError(code=-2014): API-key format invalid.
+2026-03-26 10:44:05,782 - INFO - Placing order: BTCUSDT BUY MARKET qty=0.001 price=None
+2026-03-26 10:44:06,226 - ERROR - Error placing order: APIError(code=-2014): API-key format invalid.
+2026-03-26 10:44:06,226 - INFO - Mock order used: {'orderId': 652247, 'status': 'FILLED', 'executedQty': '0.001', 'avgPrice': 'MARKET_PRICE', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'time': '2026-03-26 10:44:06.226146'}
+2026-03-26 10:44:16,953 - INFO - Placing order: BTCUSDT SELL LIMIT qty=0.001 price=70000
+2026-03-26 10:44:17,347 - ERROR - Error placing order: APIError(code=-2014): API-key format invalid.
+2026-03-26 10:44:17,365 - INFO - Mock order used: {'orderId': 716513, 'status': 'FILLED', 'executedQty': '0.001', 'avgPrice': '70000', 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'time': '2026-03-26 10:44:17.365892'}
